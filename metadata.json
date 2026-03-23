@@ -1,0 +1,8 @@
+{
+  "name": "Vision Assist AI",
+  "description": "A high-performance assistive application for visually impaired users providing object detection, OCR text reading, and voice-first interaction using Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
